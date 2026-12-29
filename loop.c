@@ -19,6 +19,6 @@ int main(){
         printf("%d\n",j);
         j++;
     }while(j<=10);
-    return 0;
+   
     
 }
