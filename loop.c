@@ -7,11 +7,18 @@ int main(){
     //return 0;
 
     // while loop
-    int i=1;
-    while(i<=10){
-        printf("%d\n",i);
-        i++;
-    }
+    //int i=1;
+    //while(i<=10){
+      //  printf("%d\n",i);
+        //i++;
+    //}
+
+    //do while loop
+    int j=1;
+    do{
+        printf("%d\n",j);
+        j++;
+    }while(j<=10);
     return 0;
     
 }
